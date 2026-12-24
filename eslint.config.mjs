@@ -2,12 +2,7 @@ import globals from "globals"
 import pluginJs from "@eslint/js"
 import tseslint from "typescript-eslint"
 import tailwind from "eslint-plugin-tailwindcss"
-import { FlatCompat } from "@eslint/eslintrc"
-
-const compat = new FlatCompat({
-  // import.meta.dirname is available after Node.js v20.11.0
-  baseDirectory: import.meta.dirname,
-})
+import next from "eslint-config-next"
 
 /** @type {import('eslint').Linter.Config[]} */
 const config = [
@@ -16,20 +11,13 @@ const config = [
   { languageOptions: { globals: { ...globals.browser, ...globals.node } } },
   pluginJs.configs.recommended,
   ...tseslint.configs.recommended,
-  ...tailwind.configs["flat/recommended"],
-  ...compat.config({
-    extends: ["next"],
-    settings: {
-      next: {
-        rootDir: ".",
-      },
-    },
-  }).filter(Boolean),
+  tailwind.configs.recommended,
+  ...next,
+  { settings: { next: { rootDir: "." } } },
   {
     settings: {
       tailwindcss: {
-        config: {},
-        cssFiles: ["app/globals.css"],
+        cssConfigPath: "app/globals.css",
       },
     },
     rules: {
