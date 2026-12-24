@@ -13,7 +13,7 @@ export default function Dolfijntjes() {
           Dolfijntjes is speciaal voor jonge kinderen die willen leren zwemmen en plezier willen maken in het water. Op een speelse manier maken zij kennis met de beginselen van het zwemmen, onder begeleiding van enthousiaste trainers.
         </p>
         <p className="mb-4 font-semibold">
-          Let op: de Dolfijntjes is alleen voor kinderen met een zwemdiploma A.
+          Let op: de Dolfijntjes is alleen voor kinderen met zwemdiploma A of hoger.
         </p>
         <p>
           Tijdens de lessen staat veiligheid voorop en worden de kinderen gestimuleerd om samen te werken en vertrouwen te krijgen in het water. Door middel van leuke spelletjes en oefeningen leren ze drijven, onder water gaan en de eerste zwemslagen maken.
