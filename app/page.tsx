@@ -54,6 +54,11 @@ export default function Home() {
         <div className="row-start-2 mr-auto mb-16 ml-auto flex max-w-200 flex-col flex-wrap items-center justify-center gap-8 sm:flex-row">
           <RectangleButton
             id="inhoud"
+            text="Renovatie It Gryn 2027"
+            subtext="Gewijzigde trainingstijden"
+            href="/renovatie-it-gryn-2027"
+          />
+          <RectangleButton
             text="Dolfijntjes"
             subtext="Direct na het A-diploma"
             href="/dolfijntjes"
